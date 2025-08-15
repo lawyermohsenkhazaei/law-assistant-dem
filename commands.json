@@ -1,0 +1,17 @@
+{
+  "language_code": "fa",
+  "commands": [
+    {
+      "command": "start",
+      "description": "شروع و خوشامد"
+    },
+    {
+      "command": "help",
+      "description": "راهنما و امکانات"
+    },
+    {
+      "command": "menu",
+      "description": "منوی اصلی خدمات"
+    }
+  ]
+}
